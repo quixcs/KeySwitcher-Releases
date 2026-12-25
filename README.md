@@ -1,23 +1,58 @@
-# KeySwitcher — Официальные релизы / Official Releases
+<div align="center">
 
-Умная смена раскладки на лету, локальная голосовая диктовка (Whisper), менеджер буфера обмена с папками и drag-and-drop, быстрые сниппеты и собственные звуки для **macOS** и **Windows**.
+# KeySwitcher
 
-100% локальная обработка — никакой телеметрии, ваши тексты и голос не покидают компьютер.
+**Умная раскладка на лету · Локальная диктовка · Буфер обмена · Сниппеты**
+
+Бесплатное приложение для **Windows** и **macOS**, которое работает **100% локально** — без облаков, подписок и телеметрии.
+
+<br/>
+
+<a href="https://github.com/quixcs/KeySwitcher-Releases/releases/latest/download/KeySwitcher-Windows.exe">
+  <img src="https://img.shields.io/badge/Скачать_для_Windows-(.exe)-E54B24?style=for-the-badge&logo=windows11&logoColor=white" alt="Скачать для Windows" height="44" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/quixcs/KeySwitcher-Releases/releases/latest/download/KeySwitcher-macOS.dmg">
+  <img src="https://img.shields.io/badge/Скачать_для_macOS-(.dmg)-1A1714?style=for-the-badge&logo=apple&logoColor=white" alt="Скачать для macOS" height="44" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/quixcs/KeySwitcher-Releases/releases/latest">
+  <img src="https://img.shields.io/badge/Все_релизы-v0.3.2-26802E?style=flat-square" alt="Все релизы" />
+</a>
+&nbsp;
+<a href="https://boosty.to/qxcs">
+  <img src="https://img.shields.io/badge/Поддержать_на-Boosty-F15F2C?style=flat-square" alt="Поддержать на Boosty" />
+</a>
+&nbsp;
+<a href="https://t.me/quixcs">
+  <img src="https://img.shields.io/badge/Telegram-@quixcs-229ED9?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
+</a>
+
+</div>
 
 ---
 
-## Скачать последнюю версию (v0.3.1)
+## Что умеет KeySwitcher
 
-| Платформа | Установщик |
+| Функция | Описание |
 | --- | --- |
-| **Windows (x64)** | [KeySwitcher-Windows.exe](https://github.com/quixcs/KeySwitcher-Releases/releases/latest/download/KeySwitcher-Windows.exe) |
-| **macOS** | [KeySwitcher-macOS.dmg](https://github.com/quixcs/KeySwitcher-Releases/releases/latest/download/KeySwitcher-macOS.dmg) |
-
-Все версии: [Releases](https://github.com/quixcs/KeySwitcher-Releases/releases/latest)
+| **Автосмена раскладки на лету** | Меняет `ghbdtn` → `привет` и `руддщ` → `hello` прямо во время набора, без ожидания пробела. Работает двойной `Shift` и для отдельных символов (`"` ↔ `@`). |
+| **10 встроенных словарей** | Базовый RU/EN, IT-термины, имена, разговорный сленг (RU/US), компании и бренды, география, финансы и бизнес, игры и соцсети, медицина и наука. **Аббревиатуры защищены только при наборе CAPS** (`API`, `РФ`, `НДС`, `ГОСТ`). |
+| **Локальная голосовая диктовка** | Офлайн-распознавание речи (Whisper) с автоматической настройкой под видеокарту или процессор. **Отдельная горячая клавиша** (`Ctrl+Shift+E`) сразу переводит русскую речь на английский. История диктовок в компактном окне с поиском и прокруткой. |
+| **Умный буфер обмена** | Папки для группировки, перенос записей кнопкой или перетаскиванием, **drag-and-drop** прямо в браузер и другие окна, иконки файлов и сайтов, сохранение после перезапуска ПК, выбор монитора. |
+| **Быстрые сниппеты** | Автозамена триггеров (`;date`, `;time`, `->`, `{clipboard}`) **+ всплывающее окно сниппетов** рядом с курсором (`Ctrl+Shift+S`) для вставки в один клик. |
+| **Умные правила набора** | Буква «Ё», дефисы (`как то` → `как-то`), двойные заглавные (`ПРивет`), инверсия Caps Lock, калькулятор (`2+2*3=`), двойные кавычки `"|"` и `«|»`, **умное тире** (`--` → `—`), **двойной пробел → точка**, **заглавная буква в начале предложения**, **удаление лишних пробелов перед знаками препинания**, **быстрые спецсимволы** (`©`, `®`, `±`, `≠`, `≤`, `≥`, `₽`, `€`). |
+| **Свои звуки и автообновление** | Загружайте собственные звуки (`.wav`, `.mp3`, `.ogg`, `.m4a`) — они сохраняются после перезапусков и обновлений. Приложение само подскажет о выходе новой версии. |
 
 ---
 
-## Поддержка и обратная связь / Support & Feedback
+## Конфиденциальность
 
-- **Поддержать автора (Boosty):** https://boosty.to/qxcs
-- **Telegram / обратная связь:** https://t.me/quixcs
+KeySwitcher работает **полностью локально**: нажатия клавиш, буфер обмена и голосовые записи никогда не отправляются на сторонние серверы. Интернет используется только для загрузки моделей распознавания речи и проверки обновлений.
+
+## Обратная связь и поддержка
+
+- Нашли баг или есть идея новой функции? Напишите напрямую в Telegram: **[@quixcs](https://t.me/quixcs)**
+- Программа бесплатная. Если она экономит вам время, можно добровольно поддержать развитие проекта «на кофе»: **[Boosty](https://boosty.to/qxcs)**
