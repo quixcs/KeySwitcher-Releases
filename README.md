@@ -20,7 +20,7 @@
 <br/><br/>
 
 <a href="https://github.com/quixcs/KeySwitcher-Releases/releases/latest">
-  <img src="https://img.shields.io/badge/Все_релизы-v0.3.8-26802E?style=flat-square" alt="Все релизы" />
+  <img src="https://img.shields.io/badge/Все_релизы-v0.3.9-26802E?style=flat-square" alt="Все релизы" />
 </a>
 &nbsp;
 <a href="https://boosty.to/qxcs">
